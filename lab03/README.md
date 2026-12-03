@@ -22,12 +22,13 @@ npm run broken   # the API returns 500 → you should see your error message
 
 _Add a screenshot of your page with the weather line: save it as `screenshot.png` in lab03 and it shows here._
 
-![My Kad Café page](screenshot.png)
+![My Kad Café page](<img width="2559" height="1439" alt="Screenshot jpg" src="https://github.com/user-attachments/assets/5269db07-e124-4c03-acb9-20b07782aa00" />
+)
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: why does `fetch` need `await` twice? What does your page show while it waits, and when it fails?_
+_I learned async fundamentals to fetching APIs, rendering safe HTML, and wiring up the browser UI_
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+_I use AI to help me find a bug that I unseen and help me to understand coding js much more_
