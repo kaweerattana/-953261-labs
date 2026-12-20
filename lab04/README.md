@@ -22,7 +22,13 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 | Request | Answer |
 |---|---|
 | `GET /api/shop` | 200, the shop |
-| _add one row for each of your routes_ | |
+| `GET /api/orders` | |
+| `GET /api/orders` | 200, the shop |
+| `POST /api/orders` | 201, the shop |
+| `DELETE /api/orders/1` | 204, the shop |
+| `GET /api/orders` | 304, the shop |
+| `POST /try.html` | 400, the shop |
+| `POST /api/menu/F01` | 404, the shop |
 
 ## Screenshot
 
