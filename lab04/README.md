@@ -22,7 +22,6 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 | Request | Answer |
 |---|---|
 | `GET /api/shop` | 200, the shop |
-| `GET /api/orders` | |
 | `GET /api/orders` | 200, the shop |
 | `POST /api/orders` | 201, the shop |
 | `DELETE /api/orders/1` | 204, the shop |
