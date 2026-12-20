@@ -32,8 +32,8 @@ _Order two items on your page and take a screenshot: save it as `screenshot.png`
 
 ## What I learned today
 
-_ Learned how to do api and some differences between 400 and 404_
+_Learned how to do api and some differences between 400 and 404_
 
 ## AI-use statement
 
-_I use AI to explain the things I don't understand to help me learn about them _
+_I use AI to explain the things I don't understand to help me learn about them_
