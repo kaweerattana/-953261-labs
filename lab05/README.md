@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | _Kaweeratana Chanapauck_ |
+| **Nickname** | _King_ |
+| **Student ID** | _692115003_ |
 | **Section** | 701 |
 
 ## How to run
@@ -21,7 +21,11 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 | Address | Template | Data it gets |
 |---|---|---|
 | `/` | `home.ejs` | `title`, `shop` |
-| _add one row for each of your routes_ | | |
+| `/menu (also ?category=drink)` | `menu.ejs` | `title, items` |
+| `/menu/:id` | `item.ejs` | `title, item` |
+| `/menu/:id with an unknown id (status 404)` | `404.ejs` | `title` |
+| `/about` | `about.ejs` | `title, shop` |
+| `any other address (status 404)	` | `404.ejs` | `title` |
 
 ## Screenshot
 
@@ -31,8 +35,8 @@ _Take a screenshot of your /menu page: save it as `screenshot.png` in lab05 and 
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: what is the difference between `<% %>`, `<%= %>` and `<%- %>`? Why do we use partials?_
+_Learn how to use partial; the reason is to decrease the unnecessary lines _
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+_I use AI to point out where I erorr and let it explain the reason to me and also help me understand more _
