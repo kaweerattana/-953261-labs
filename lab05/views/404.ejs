@@ -1,4 +1,8 @@
 <%# Task 4: include the partials (as in menu.ejs) %>
-
+<% if (item.available) { %>
+  <p class="price"><%= item.price %> THB</p>
+<% } else { %>
+  <p class="sold-out">Sold out</p>
+<% } %>
 <h1>Page not found</h1>
 <p>Sorry, we don't have this page. <a href="/menu">See the menu</a></p>
